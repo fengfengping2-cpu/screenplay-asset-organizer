@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本资产整理"
+  short_description: "先拆人物场景道具并核对已有资产包"
+  default_prompt: "Use $screenplay-asset-organizer to lock the target script version, pre-split characters, scenes, and props, map any existing asset package to standard asset objects, separate completed, extension, rename, reclassify, redo, reference-only, and missing items, then generate one asset prompt at a time."

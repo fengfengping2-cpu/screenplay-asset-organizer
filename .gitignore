@@ -1,0 +1,11 @@
+.agents/
+
+# Project-specific generated outputs
+WAKE01_*.md
+script_extracted.txt
+screenplay_source.docx
+*.docx
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
